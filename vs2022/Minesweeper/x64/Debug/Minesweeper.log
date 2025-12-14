@@ -1,0 +1,43 @@
+﻿生成启动时间为 2025/12/14 13:10:38。
+日志记录详细程度设置为: Normal。     1>项目“C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\vs2022\Minesweeper.vcxproj”在节点 2 上(Build 个目标)。
+     1>PrepareForBuild:
+         已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+         正在创建目录“Minesweeper\x64\Debug\Minesweeper.tlog\”。
+       InitializeBuildStatus:
+         正在创建“Minesweeper\x64\Debug\Minesweeper.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+         正在对“Minesweeper\x64\Debug\Minesweeper.tlog\unsuccessfulbuild”执行 Touch 任务。
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /permissive- /Fo"Minesweeper\x64\Debug\\" /Fd"Minesweeper\x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt ..\src\main.cpp ..\src\ScreenCapture.cpp ..\src\utils\opencv_utils.cpp
+         main.cpp
+     1>C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\src\main.cpp(72,37): warning C4244: “参数”: 从“_Rep”转换到“int”，可能丢失数据
+C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\src\main.cpp(72,37): warning C4244:         with
+C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\src\main.cpp(72,37): warning C4244:         [
+C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\src\main.cpp(72,37): warning C4244:             _Rep=__int64
+C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\src\main.cpp(72,37): warning C4244:         ]
+         ScreenCapture.cpp
+         opencv_utils.cpp
+         正在生成代码...
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\vs2022\..\bin\x64\Debug\Minesweeper.exe" /INCREMENTAL /ILK:"Minesweeper\x64\Debug\Minesweeper.ilk" /NOLOGO opencv_world4110d.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\vs2022\..\bin\x64\Debug\Minesweeper.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\vs2022\..\bin\x64\Debug\Minesweeper.lib" /MACHINE:X64 Minesweeper\x64\Debug\main.obj
+         Minesweeper\x64\Debug\ScreenCapture.obj
+         Minesweeper\x64\Debug\opencv_utils.obj
+         Minesweeper.vcxproj -> C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\bin\x64\Debug\Minesweeper.exe
+       FinalizeBuildStatus:
+         正在删除文件“Minesweeper\x64\Debug\Minesweeper.tlog\unsuccessfulbuild”。
+         正在对“Minesweeper\x64\Debug\Minesweeper.tlog\Minesweeper.lastbuildstate”执行 Touch 任务。
+     1>已完成生成项目“C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\vs2022\Minesweeper.vcxproj”(Build 个目标)的操作。
+
+已成功生成。
+
+       “C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\vs2022\Minesweeper.vcxproj”(Build 目标) (1) ->
+       (ClCompile 目标) -> 
+         C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\src\main.cpp(72,37): warning C4244: “参数”: 从“_Rep”转换到“int”，可能丢失数据
+       C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\src\main.cpp(72,37): warning C4244:         with
+       C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\src\main.cpp(72,37): warning C4244:         [
+       C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\src\main.cpp(72,37): warning C4244:             _Rep=__int64
+       C:\Users\WangJQ\source\repos\d1stort01\Minesweeper\src\main.cpp(72,37): warning C4244:         ]
+
+    1 个警告
+    0 个错误
+
+已用时间 00:00:05.75
