@@ -49,13 +49,16 @@ bool ScreenCapture::Initialize()
 
 Mat ScreenCapture::GetScreen()
 {
+    static Mat screen_mat;
+    static Mat bgr_mat;
+
     ComPtr<IDXGIResource> desktop_res = nullptr;
     DXGI_OUTDUPL_FRAME_INFO frame_info;
 
     // Try to grab the next desktop frame (non-blocking call)
-    HRESULT hr = _duplication->AcquireNextFrame(0, &frame_info, &desktop_res);
+    HRESULT hr = _duplication->AcquireNextFrame(1000, &frame_info, &desktop_res);
     if (FAILED(hr)) {
-        std::cout << "next desktop frame -> failed\n";
+        std::cout << "Failed to acquire frame from output duplication!\n";
         return bgr_mat;
     }
 

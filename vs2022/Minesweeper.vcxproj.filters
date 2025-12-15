@@ -24,9 +24,18 @@
     <ClCompile Include="..\src\utils\opencv_utils.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="..\src\utils\algo_utils.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\include\ScreenCapture.hpp">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\utils\algo_utils.hpp">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\utils\opencv_utils.hpp">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>

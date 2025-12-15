@@ -1,5 +1,4 @@
 #pragma once
-
 #include <d3d11.h>
 #include <dxgi1_3.h>
 #include <wrl.h>
@@ -26,7 +25,6 @@ private:
     ComPtr<ID3D11DeviceContext> _deviceContext = nullptr;
     ComPtr<IDXGIOutputDuplication> _duplication = nullptr;
 
-    Mat screen_mat;
-    Mat bgr_mat;
+    
 };
 
